@@ -1,8 +1,11 @@
+
 name: K7EL_STORE
+
 options:
   bundleIdPrefix: com.k7el
   deploymentTarget:
-    iOS: "16.0"
+    iOS: "15.0"
+
 targets:
   K7EL_STORE:
     type: application
@@ -12,9 +15,8 @@ targets:
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.k7el.store
-        PRODUCT_NAME: K7EL_STORE
-        SWIFT_VERSION: "5.0"
-        TARGETED_DEVICE_FAMILY: "1,2"
+        PRODUCT_NAME: K7EL STORE
         INFOPLIST_KEY_CFBundleDisplayName: K7EL STORE
-        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
         GENERATE_INFOPLIST_FILE: YES
