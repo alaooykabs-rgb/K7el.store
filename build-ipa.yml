@@ -1,5 +1,5 @@
 name: Build k7el store ipa
-on:
+on: 
   workflow_dispatch:
   push:
     branches: [ main, master ]
