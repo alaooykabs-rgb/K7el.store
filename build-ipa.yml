@@ -1,4 +1,4 @@
-name: Build K7EL STORE IPA
+name: .github/workflows/build-ipa.yml
 on:
   workflow_dispatch:
   push:
