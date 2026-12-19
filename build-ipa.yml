@@ -1,4 +1,4 @@
-name: .github/workflows/build-ipa.yml
+name: Build k7el store ipa
 on:
   workflow_dispatch:
   push:
